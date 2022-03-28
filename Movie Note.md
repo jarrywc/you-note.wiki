@@ -1,1 +1,0 @@
-### The Movie Note Component
