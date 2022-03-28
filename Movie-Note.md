@@ -1,15 +1,18 @@
-# Movie Note Component
+# Movie Note React Component
 
-## Movie Component
+## Movie
 
 
-## Note Component
+## Note
 
 
 # Upper Class Functions
 
 
-## Movie Component
+## Movie Note
 
 
-## Note Component
+## Movie
+
+
+## Note
