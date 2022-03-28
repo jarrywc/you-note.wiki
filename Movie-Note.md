@@ -1,3 +1,15 @@
-# The Movie Note Component
+# Movie Note Component
 
-## Movie Instance
+## Movie Component
+
+
+## Note Component
+
+
+# Upper Class Functions
+
+
+## Movie Component
+
+
+## Note Component
